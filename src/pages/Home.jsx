@@ -51,7 +51,7 @@ const Home = () => {
                                 <div className={styles.locationImage}></div>
                                 <h3 className={styles.locationName}>{location.name}</h3>
                                 <p className={styles.locationRegion}>{location.region}</p>
-                                <p className={styles.locationCount}>{location.count} properties</p>
+                                <p className={styles.locationCount}>{location.count} {location.units}</p>
                             </div>
                         ))}
                     </div>
