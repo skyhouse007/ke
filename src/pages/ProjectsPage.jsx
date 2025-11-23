@@ -6,8 +6,8 @@ import projects from '../data/projects';
 const ProjectsPage = () => {
     return (
         <div className={styles.projectsPage}>
-            <h1 className={styles.pageTitle}>Our Projects</h1>
-            <p className={styles.subtitle}>Discover Premium Properties Across India</p>
+            <h1 className={styles.pageTitle}>Our Bangalore Projects</h1>
+            <p className={styles.subtitle}>Discover Premium Properties Across Bangalore's Prime Locations</p>
             <div className={styles.projectsGrid}>
                 {projects.map(project => (
                     <ProjectCard
