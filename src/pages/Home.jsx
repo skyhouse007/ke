@@ -5,11 +5,10 @@ const Home = () => {
     const [searchQuery, setSearchQuery] = useState('');
 
     const locations = [
-        {
-            name: 'Bangalore',
-            count: 15,
-            regions: ['North Bangalore', 'South Bangalore', 'East Bangalore', 'West Bangalore']
-        }
+        { name: 'Whitefield', count: 5, region: 'East Bangalore' },
+        { name: 'Hebbal', count: 3, region: 'North Bangalore' },
+        { name: 'Sarjapur Road', count: 4, region: 'South Bangalore' },
+        { name: 'Indiranagar', count: 3, region: 'East Bangalore' }
     ];
 
     const handleSearch = (e) => {
