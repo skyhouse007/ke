@@ -141,10 +141,18 @@
   color: var(--text-color);
 }
 
+.locationRegion {
+  font-size: 0.8rem;
+  color: #9ca3af;
+  padding: 0 1rem;
+  margin-bottom: 0.25rem;
+}
+
 .locationCount {
   font-size: 0.875rem;
-  color: #6b7280;
+  color: var(--primary-color);
   padding: 0 1rem 1rem;
+  font-weight: 600;
 }
 
 .features {
