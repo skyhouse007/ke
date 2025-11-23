@@ -5,10 +5,9 @@ const Home = () => {
     const [searchQuery, setSearchQuery] = useState('');
 
     const locations = [
-        { name: 'Whitefield', count: 5, region: 'East Bangalore' },
-        { name: 'Hebbal', count: 3, region: 'North Bangalore' },
-        { name: 'Sarjapur Road', count: 4, region: 'South Bangalore' },
-        { name: 'Indiranagar', count: 3, region: 'East Bangalore' }
+        { name: 'Godrej Thanisandra', count: 550, region: 'North Bangalore', units: 'units' },
+        { name: 'Godrej Hoskote', count: 400, region: 'East Bangalore', units: 'units' },
+        { name: 'Godrej MSR City', count: 4000, region: 'Devanahalli', units: 'units' }
     ];
 
     const handleSearch = (e) => {
