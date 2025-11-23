@@ -1,5 +1,5 @@
 .nav {
-  background-color: var(--white);
+  background-color: var(--primary-color);
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
   position: fixed;
   width: 100%;
@@ -14,6 +14,13 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 2rem;
+}
+
+.navCenter {
+  flex: 1;
+  display: flex;
+  justify-content: center;
 }
 
 .logo {
@@ -22,17 +29,16 @@
   gap: 0.75rem;
   font-size: 1.125rem;
   font-weight: 700;
-  color: var(--primary-color);
+  color: var(--white);
   text-decoration: none;
 }
 
 .logoImg {
-  height: 64px;
-  max-height: 64px;
+  height: 40px;
+  max-height: 40px;
   width: auto;
   display: inline-block;
   object-fit: contain;
-  /* make sure image stays crisp and doesn't overflow */
   vertical-align: middle;
 }
 
@@ -48,18 +54,54 @@
 }
 
 .navLink {
-  color: var(--text-color);
+  color: var(--white);
   text-decoration: none;
   font-weight: 500;
   transition: color 0.3s ease;
+  border-bottom: 2px solid transparent;
 }
 
 .navLink:hover {
+  border-bottom-color: var(--accent-color);
+}
+
+.consultButton {
+  color: var(--white);
+  border: 2px solid var(--white);
+  background-color: transparent;
+  padding: 0.5rem 1.5rem;
+  border-radius: 0.375rem;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.consultButton:hover {
+  background-color: var(--white);
   color: var(--primary-color);
 }
 
 @media (max-width: 768px) {
+  .navContainer {
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+
+  .navCenter {
+    flex: 0 0 100%;
+    order: 3;
+  }
+
   .navList {
     display: none;
+  }
+
+  .consultButton {
+    order: 2;
   }
 }
