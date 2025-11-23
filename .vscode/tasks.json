@@ -1,0 +1,10 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Scaffold Vite + React Project",
+			"type": "shell",
+			"command": "npm init -y; npm install vite react react-dom; npx vite@latest;"
+		}
+	]
+}
