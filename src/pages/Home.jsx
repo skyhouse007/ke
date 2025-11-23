@@ -20,8 +20,8 @@ const Home = () => {
         <>
             <section className={styles.hero}>
                 <div className={styles.heroContent}>
-                    <h1 className={styles.heroTitle}>Property Advice That Puts You First</h1>
-                    <p className={styles.heroSubtitle}>No pressure. No bias. Just honest insights you can trust.</p>
+                    <h1 className={styles.heroTitle}>Bangalore's Finest Properties</h1>
+                    <p className={styles.heroSubtitle}>Premium residential projects in India's tech capital with unmatched quality and amenities.</p>
 
                     <form className={styles.searchBar} onSubmit={handleSearch}>
                         <div className={styles.searchInputContainer}>
@@ -31,7 +31,7 @@ const Home = () => {
                             </svg>
                             <input
                                 type="text"
-                                placeholder="Search Areas, Cities"
+                                placeholder="Search Bangalore Areas"
                                 value={searchQuery}
                                 onChange={(e) => setSearchQuery(e.target.value)}
                                 className={styles.searchInput}
