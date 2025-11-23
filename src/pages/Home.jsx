@@ -67,6 +67,52 @@ const Home = () => {
                 </div>
             </section>
 
+            <section className={styles.videosSection}>
+                <div className="container">
+                    <h2 className={styles.videosTitle}>Explore Our Properties</h2>
+                    <p className={styles.videosSubtitle}>Watch our project tours, amenities, and virtual site visits</p>
+
+                    <div className={styles.videosGrid}>
+                        {videos.map((video, index) => (
+                            <a
+                                key={index}
+                                href={`https://www.youtube.com/watch?v=${video.id}`}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className={`${styles.videoCard} ${styles[video.type]}`}
+                            >
+                                <div className={styles.videoThumbnail}>
+                                    <img
+                                        src={`https://img.youtube.com/vi/${video.id}/maxresdefault.jpg`}
+                                        alt={video.title}
+                                        className={styles.videoImage}
+                                    />
+                                    <div className={styles.videoOverlay}>
+                                        <div className={styles.playButton}>▶</div>
+                                        <span className={styles.duration}>{video.duration}</span>
+                                    </div>
+                                </div>
+                                <div className={styles.videoInfo}>
+                                    <h3 className={styles.videoTitle}>{video.title}</h3>
+                                    <p className={styles.videoType}>{video.type === 'short' ? 'YouTube Short' : 'Full Video'}</p>
+                                </div>
+                            </a>
+                        ))}
+                    </div>
+
+                    <div className={styles.youtubeChannelLink}>
+                        <a
+                            href="https://youtube.com/@southconnectionyt?si=ENHYbtfjdL54v5C2"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className={styles.channelButton}
+                        >
+                            Subscribe to Our Channel
+                        </a>
+                    </div>
+                </div>
+            </section>
+
             <section className={styles.features}>
                 <div className="container">
                     <div className={styles.featuresGrid}>
