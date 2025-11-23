@@ -19,8 +19,8 @@ const Home = () => {
         <>
             <section className={styles.hero}>
                 <div className={styles.heroContent}>
-                    <h1 className={styles.heroTitle}>Bangalore's Finest Properties</h1>
-                    <p className={styles.heroSubtitle}>Premium residential projects in India's tech capital with unmatched quality and amenities.</p>
+                    <h1 className={styles.heroTitle}>Godrej Properties in Bangalore</h1>
+                    <p className={styles.heroSubtitle}>Exceptional residential developments across North and East Bangalore with world-class amenities and prime locations.</p>
 
                     <form className={styles.searchBar} onSubmit={handleSearch}>
                         <div className={styles.searchInputContainer}>
