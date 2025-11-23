@@ -1,17 +1,63 @@
-import React from 'react';
+import React, { useState } from 'react';
 import styles from '../styles/Home.module.css';
 
 const Home = () => {
+    const [searchQuery, setSearchQuery] = useState('');
+
+    const locations = [
+        { name: 'Bangalore', count: 12 },
+        { name: 'Chennai', count: 8 },
+        { name: 'Hyderabad', count: 10 },
+        { name: 'Pune', count: 6 }
+    ];
+
+    const handleSearch = (e) => {
+        e.preventDefault();
+        console.log('Search for:', searchQuery);
+    };
+
     return (
         <>
             <section className={styles.hero}>
                 <div className={styles.heroContent}>
-                    <h1 className={styles.heroTitle}>Welcome to Khandelwal Estate</h1>
-                    <p className={styles.heroSubtitle}>Discover Luxury Living in the Heart of Bangalore</p>
-                    <button className={styles.ctaButton}>Schedule a Site Visit</button>
+                    <h1 className={styles.heroTitle}>Property Advice That Puts You First</h1>
+                    <p className={styles.heroSubtitle}>No pressure. No bias. Just honest insights you can trust.</p>
+
+                    <form className={styles.searchBar} onSubmit={handleSearch}>
+                        <div className={styles.searchInputContainer}>
+                            <svg className={styles.searchIcon} xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                                <circle cx="11" cy="11" r="8"></circle>
+                                <path d="m21 21-4.35-4.35"></path>
+                            </svg>
+                            <input
+                                type="text"
+                                placeholder="Search Areas, Cities"
+                                value={searchQuery}
+                                onChange={(e) => setSearchQuery(e.target.value)}
+                                className={styles.searchInput}
+                            />
+                        </div>
+                        <button type="submit" className={styles.searchButton}>Search</button>
+                    </form>
+                </div>
+                <div className={styles.heroImage}></div>
+            </section>
+
+            <section className={styles.locations}>
+                <div className="container">
+                    <h2 className={styles.locationsTitle}>Present in</h2>
+                    <div className={styles.locationsGrid}>
+                        {locations.map((location, index) => (
+                            <div key={index} className={styles.locationCard}>
+                                <div className={styles.locationImage}></div>
+                                <h3 className={styles.locationName}>{location.name}</h3>
+                                <p className={styles.locationCount}>{location.count}</p>
+                            </div>
+                        ))}
+                    </div>
                 </div>
             </section>
-            
+
             <section className={styles.features}>
                 <div className="container">
                     <div className={styles.featuresGrid}>
