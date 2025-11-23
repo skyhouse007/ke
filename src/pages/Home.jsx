@@ -11,12 +11,8 @@ const Home = () => {
     ];
 
     const videos = [
-        { type: 'short', id: 'dQw4w9WgXcQ', title: 'Godrej Properties Tour', duration: '0:45' },
-        { type: 'long', id: 'jNQXAC9IVRw', title: 'Godrej MSR City Full Project Overview', duration: '12:30' },
-        { type: 'short', id: '9bZkp7q19f0', title: 'Project Amenities', duration: '0:30' },
-        { type: 'long', id: 'tYzMGcUty6s', title: 'Thanisandra Luxury Living', duration: '8:45' },
-        { type: 'short', id: 'kffacxfA7g4', title: 'Virtual Site Visit', duration: '1:00' },
-        { type: 'long', id: 'ZbJvzb6wvzQ', title: 'Hoskote Project Details', duration: '10:15' }
+        { type: 'long', id: '8oBUkonn1eM', title: 'Godrej Properties Bangalore', duration: '' },
+        { type: 'short', id: 'Mcen7IXOTxg', title: 'Godrej Properties Short', duration: '' }
     ];
 
     const handleSearch = (e) => {
