@@ -79,9 +79,12 @@ const Home = () => {
                             >
                                 <div className={styles.videoThumbnail}>
                                     <img
-                                        src={`https://img.youtube.com/vi/${video.id}/maxresdefault.jpg`}
+                                        src={`https://img.youtube.com/vi/${video.id}/hqdefault.jpg`}
                                         alt={video.title}
                                         className={styles.videoImage}
+                                        onError={(e) => {
+                                            e.target.src = `https://img.youtube.com/vi/${video.id}/default.jpg`;
+                                        }}
                                     />
                                     <div className={styles.videoOverlay}>
                                         <div className={styles.playButton}>▶</div>
