@@ -44,7 +44,7 @@ const Home = () => {
 
             <section className={styles.locations}>
                 <div className="container">
-                    <h2 className={styles.locationsTitle}>Properties Across Bangalore</h2>
+                    <h2 className={styles.locationsTitle}>Our Projects</h2>
                     <div className={styles.locationsGrid}>
                         {locations.map((location, index) => (
                             <div key={index} className={styles.locationCard}>
