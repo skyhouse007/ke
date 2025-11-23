@@ -87,7 +87,21 @@
 }
 
 @media (max-width: 768px) {
+  .navContainer {
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+
+  .navCenter {
+    flex: 0 0 100%;
+    order: 3;
+  }
+
   .navList {
     display: none;
+  }
+
+  .consultButton {
+    order: 2;
   }
 }
